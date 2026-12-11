@@ -11,7 +11,7 @@
 a{text-decoration:none;color:inherit}.top{background:var(--navy);color:white;text-align:center;padding:9px 14px;font-size:13px}.top a{font-weight:700}
 header{background:#fff;position:sticky;top:0;z-index:10;box-shadow:0 3px 16px #09285f18}
 .nav{max-width:1120px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:12px 18px;gap:14px}
-.brand{display:flex;align-items:center;gap:10px}.brand-mark{width:48px;height:48px;border-radius:14px;background:linear-gradient(135deg,var(--blue),var(--navy));color:white;display:grid;place-items:center;font-size:25px}
+.brand{display:flex;align-items:center;gap:10px;min-width:0}.brand-photo{width:62px;height:62px;object-fit:cover;object-position:center;border-radius:12px;border:2px solid #e0eaf8;box-shadow:0 3px 10px #09285f18}.brand-mark{width:48px;height:48px;border-radius:14px;background:linear-gradient(135deg,var(--blue),var(--navy));color:white;display:grid;place-items:center;font-size:25px}
 .brand strong{display:block;font-size:clamp(19px,4vw,27px);color:var(--navy)}.brand small{font-size:11px;color:#53627a;font-weight:700}
 nav{display:flex;align-items:center;gap:20px;font-weight:700;font-size:14px}nav a:hover{color:var(--blue)}
 .menu{display:none;border:0;background:var(--sky);color:var(--navy);font-size:25px;border-radius:10px;padding:7px 12px}
@@ -26,40 +26,41 @@ h1{font-size:clamp(34px,5vw,57px);line-height:1.04;color:var(--navy);margin:12px
 .services{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.service{background:#fff;border:1px solid #dce7f7;border-radius:18px;padding:22px;box-shadow:0 6px 18px #09285f0c}.service .ico{font-size:30px}.service h3{margin:12px 0 7px;color:var(--navy)}.service p{margin:0;color:#66738a;line-height:1.5;font-size:14px}
 .callout{background:linear-gradient(110deg,var(--navy),#0756c9);color:#fff;border-radius:22px;padding:25px;display:flex;justify-content:space-between;align-items:center;gap:20px}.callout h2{margin:0 0 8px;font-size:25px}.callout p{margin:0;color:#dce9ff}.wa{background:#10a653;color:#fff;white-space:nowrap}
 footer{margin-top:42px;background:#061d49;color:#eaf1ff;padding:28px 18px;text-align:center}footer strong{font-size:20px}footer p{font-size:13px;color:#c4d2ed;line-height:1.6}
-@media(max-width:760px){.top{font-size:11px}.nav{padding:10px 14px}.brand-mark{width:42px;height:42px}.brand small{font-size:9px}.menu{display:block}nav{display:none;position:absolute;left:12px;right:12px;top:68px;background:#fff;padding:16px;border-radius:14px;box-shadow:0 10px 25px #09285f22;flex-direction:column;align-items:stretch;gap:0}nav.open{display:flex}nav a{padding:12px;border-bottom:1px solid #edf1f8}.hero{grid-template-columns:1fr;margin-top:8px;gap:14px}.hero-copy{padding:12px 2px 0}.hero p{font-size:15px}.photo-wrap{max-width:520px;margin:auto}.photo-wrap img{max-height:none}.services{grid-template-columns:repeat(2,1fr);gap:10px}.service{padding:16px}.service h3{font-size:16px}.callout{display:block;text-align:center;padding:23px 17px}.callout .btn{margin-top:17px}.section{margin:28px auto}.section-head h2{font-size:25px}}
+@media(max-width:760px){.top{font-size:11px}.nav{padding:10px 14px}.brand-photo{width:50px;height:50px;border-radius:10px}.brand-mark{width:42px;height:42px}.brand small{font-size:9px}.menu{display:block}nav{display:none;position:absolute;left:12px;right:12px;top:68px;background:#fff;padding:16px;border-radius:14px;box-shadow:0 10px 25px #09285f22;flex-direction:column;align-items:stretch;gap:0}nav.open{display:flex}nav a{padding:12px;border-bottom:1px solid #edf1f8}.hero{grid-template-columns:1fr;margin-top:8px;gap:14px}.hero-copy{padding:12px 2px 0}.hero p{font-size:15px}.photo-wrap{max-width:520px;margin:auto}.photo-wrap img{max-height:none}.services{grid-template-columns:repeat(2,1fr);gap:10px}.service{padding:16px}.service h3{font-size:16px}.callout{display:block;text-align:center;padding:23px 17px}.callout .btn{margin-top:17px}.section{margin:28px auto}.section-head h2{font-size:25px}}
 @media(max-width:380px){.services{grid-template-columns:1fr}.brand strong{font-size:18px}}
 
 .notice-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-.photo-first{display:block;max-width:1120px;margin:18px auto 8px}.photo-first .photo-wrap{max-width:920px;margin:0 auto;padding:10px}.photo-first .photo-wrap img{width:100%;max-height:580px;object-fit:contain;object-position:center}
-#updates{margin-top:22px}.notice-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.notice-card{min-height:155px;transition:transform .18s ease,box-shadow .18s ease}.notice-card:hover{transform:translateY(-3px);box-shadow:0 12px 24px #09285f18}
-
 .notice-card{display:block;text-decoration:none;background:#fff;border:1px solid #dce7f7;border-radius:16px;padding:20px;color:var(--navy);box-shadow:0 6px 18px #09285f0c}
 .notice-card strong{display:block;font-size:17px;margin:8px 0 5px}.notice-card span{font-size:27px}.notice-card p{margin:0;color:#66738a;font-size:13px;line-height:1.5}
 .contact-grid{display:grid;grid-template-columns:1fr 230px;gap:22px;align-items:center;background:#fff;border:1px solid #dce7f7;border-radius:20px;padding:22px}
-.qr-card{text-align:center}.qr-card img{width:100%;max-width:210px;height:auto;border-radius:12px;border:1px solid #e5eaf2}.contact-lines{line-height:2;color:#24334d}.contact-lines a{color:#0756c9;font-weight:700;text-decoration:none}
-@media(max-width:760px){.notice-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.photo-first{margin-top:10px}.photo-first .photo-wrap{padding:7px}.contact-grid{grid-template-columns:1fr}.qr-card img{max-width:190px}}
-@media(max-width:420px){.notice-grid{grid-template-columns:1fr}.notice-card{min-height:auto;padding:18px}.notice-card strong{font-size:18px}}
+.qr-card{text-align:center}.qr-card img{width:100%;max-width:250px;height:auto;object-fit:contain;border-radius:14px;border:1px solid #e5eaf2;background:#fff;padding:6px}.contact-lines{line-height:2;color:#24334d}.contact-lines a{color:#0756c9;font-weight:700;text-decoration:none}
+@media(max-width:760px){.notice-grid{grid-template-columns:repeat(2,1fr)}.contact-grid{grid-template-columns:1fr}.qr-card img{max-width:230px}}
 
 </style>
 </head>
 <body>
 <div class="top">📞 <a href="tel:03037001041">0303 7001041</a> &nbsp; | &nbsp; Qasim Road, Bahawalnagar</div>
 <header><div class="nav">
-  <a class="brand" href="#"><span class="brand-mark">📸</span><span><strong>Asif Photo State</strong><small>Photostat · Printing · Online Services</small></span></a>
+  <a class="brand" href="#" aria-label="Asif Photo State home"><img class="brand-photo" src="assets/images/asif-owner.jpg" alt="Asif Photo State poster"><span><strong>Asif Photo State</strong><small>Photostat · Printing · Online Services</small></span></a>
   <button class="menu" aria-label="Open menu" onclick="document.querySelector('nav').classList.toggle('open')">☰</button>
   <nav><a href="#">Home</a><a href="#updates">Ishtiharaat</a><a href="#updates">Jobs</a><a href="#updates">Announcements</a><a href="#updates">Government Schemes</a><a href="#services">Our Services</a><a href="#contact">Contact</a></nav>
 </div></header>
 <main>
-<section class="hero photo-first" id="about" aria-label="Asif Photo State banner">
-  <div class="photo-wrap"><img src="assets/images/asif-owner.jpg" alt="Asif Photo State original shop and services poster"></div>
+<section class="hero" id="about">
+  <div class="hero-copy"><div class="eyebrow">Welcome to Asif Photo State</div>
+    <h1>Your Work,<br><span>Our Priority!</span></h1>
+    <p>Photostat, composing, printing, binding and lamination services — all in one place. We are here to help with your everyday document and job-application needs.</p>
+    <div class="actions"><a class="btn primary" href="#services">Explore Services →</a><a class="btn secondary" href="https://wa.me/923037001041">WhatsApp Us</a></div>
+  </div>
+  <div class="photo-wrap"><img src="assets/images/asif-owner.jpg" alt="Asif Photo State original shop poster supplied by the owner"></div>
 </section>
 <section class="section" id="updates">
-  <div class="section-head"><h2>Information & Updates</h2><p>Choose the information you need.</p></div>
+  <div class="section-head"><h2>Ishtiharaat, Jobs & Updates</h2><p>Latest notices and useful public information.</p></div>
   <div class="notice-grid">
     <a class="notice-card" href="#contact"><span>📢</span><strong>Ishtiharaat</strong><p>Advertisements and public notices.</p></a>
-    <a class="notice-card" href="#contact"><span>💼</span><strong>Jobs</strong><p>Latest job information and application help.</p></a>
-    <a class="notice-card" href="#contact"><span>🔔</span><strong>Announcements</strong><p>Important news and public announcements.</p></a>
-    <a class="notice-card" href="#contact"><span>🏛️</span><strong>Government Schemes</strong><p>Government schemes, eligibility information and guidance.</p></a>
+    <a class="notice-card" href="#contact"><span>💼</span><strong>Jobs</strong><p>New job information and application help.</p></a>
+    <a class="notice-card" href="#contact"><span>🔔</span><strong>Announcements</strong><p>Important updates and announcements.</p></a>
+    <a class="notice-card" href="#contact"><span>🏛️</span><strong>Government Schemes</strong><p>Government scheme information and guidance.</p></a>
   </div>
 </section>
 <section class="section" id="services">
