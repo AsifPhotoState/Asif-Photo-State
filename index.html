@@ -3,42 +3,54 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Asif Photostat - printing, photocopy and online services.">
-  <title>Asif Photostat | Online Services</title>
-  <link rel="stylesheet" href="style.css">
+  <meta name="theme-color" content="#073b83">
+  <meta name="description" content="Asif Photostat — printing, photocopy, document and online application services.">
+  <title>Asif Photostat | Printing • Photocopy • Online Services</title>
+  <style>
+    :root{--navy:#062d68;--blue:#0756c9;--blue2:#1675ed;--pale:#edf5ff;--line:#c9ddfb;--yellow:#ffcf18;--green:#08a83c;--ink:#071d49;--muted:#52627e;--white:#fff}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#f7faff}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}
+    .topbar{background:var(--navy);color:#fff;padding:9px 4%;display:flex;justify-content:space-between;gap:10px;align-items:center;font-size:13px;flex-wrap:wrap}.topbar .contact{display:flex;gap:16px;flex-wrap:wrap}.tagline{font-style:italic;font-weight:700}
+    header{background:#fff;display:flex;align-items:center;justify-content:space-between;padding:12px 4%;gap:14px;box-shadow:0 3px 14px #062d6814;position:sticky;top:0;z-index:10}.brand{display:flex;align-items:center;gap:12px;min-width:0}.brand-icon{font-size:45px}.brand h1{font-size:clamp(22px,4vw,34px);margin:0;color:#0756c9;line-height:1.05}.brand h1 span{color:#071d49}.brand p{font-size:12px;font-weight:700;margin:4px 0 0}.nav{display:flex;align-items:center;gap:17px;font-weight:700;font-size:14px}.nav a:hover{color:var(--blue)}.languages{display:flex;gap:6px}.languages button{border:0;border-radius:22px;padding:9px 12px;color:#fff;background:var(--blue);font-weight:700}.languages button:nth-child(2){background:#079d3b}.languages button:nth-child(3){background:#6635c9}.menu-btn{display:none;border:1px solid var(--line);background:#f4f8ff;color:var(--blue);font-size:25px;border-radius:12px;padding:5px 12px}
+    .hero{margin:0 auto;background:linear-gradient(105deg,#fff 0%,#f3f8ff 44%,#dcecff 100%);padding:34px 5%;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:20px;overflow:hidden}.hero h2{font-size:clamp(34px,6vw,62px);line-height:1.02;margin:0 0 12px;color:#071d49}.hero h2 strong{color:var(--blue)}.hero h3{font-size:clamp(17px,2.5vw,24px);margin:0 0 10px;color:var(--blue)}.hero p{font-size:17px;line-height:1.45;margin:0 0 18px;max-width:480px}.cta{display:inline-block;background:var(--yellow);color:#101b34;font-weight:800;padding:13px 22px;border-radius:28px;box-shadow:0 4px 10px #a77b001f}.printer{min-height:240px;border-radius:24px;background:radial-gradient(circle at 30% 20%,#fff 0,#eaf3ff 50%,#c5dcff 100%);display:flex;align-items:center;justify-content:center;font-size:clamp(100px,19vw,190px);position:relative}.printer:after{content:'PRINT  •  COPY  •  APPLY ONLINE';position:absolute;bottom:16px;right:10px;background:var(--yellow);padding:10px 14px;border-radius:8px;font-weight:900;font-size:clamp(10px,1.5vw,15px);transform:rotate(-3deg)}
+    .section{padding:24px 4%}.services{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.service{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px 12px;display:flex;align-items:center;gap:12px;box-shadow:0 3px 10px #0756c90c;min-height:96px}.service .ico{font-size:35px}.service strong{font-size:16px;line-height:1.25}.service:hover{border-color:var(--blue);transform:translateY(-2px);transition:.2s}
+    .info-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:14px;padding:0 4% 22px}.panel{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 3px 12px #0756c90c}.panel-title{background:linear-gradient(90deg,var(--blue),#0b78e8);color:#fff;padding:13px 17px;font-weight:800;font-size:19px}.updates{padding:8px 16px}.update{padding:12px 0;border-bottom:1px solid #e5edf8;font-size:14px;display:flex;justify-content:space-between;gap:10px}.update:last-child{border:0}.new{background:#ef2929;color:#fff;font-size:10px;padding:4px 6px;border-radius:5px;margin-right:7px;font-weight:800}.wa-panel{background:#fff;border:2px solid #0bb94b;border-radius:18px;display:flex;align-items:center;justify-content:space-around;gap:12px;padding:18px}.wa-copy{text-align:center}.wa-copy h3{margin:0 0 7px;color:#078d36;font-size:21px}.wa-copy p{margin:0 0 12px;font-weight:700}.wa-btn{display:inline-block;background:#08ad43;color:#fff;padding:12px 22px;border-radius:28px;font-weight:800}.qr-placeholder{width:100px;height:100px;border:2px dashed #8aa0bc;border-radius:8px;display:grid;place-items:center;text-align:center;font-size:12px;color:var(--muted);padding:6px}
+    .highlights{margin:0 4% 20px;background:#eaf3ff;border:1px solid var(--line);border-radius:18px;padding:17px;display:grid;grid-template-columns:1fr 1fr;gap:12px}.highlights h3{margin:0 0 10px;color:var(--blue)}.highlights ul{margin:0;padding-left:20px;line-height:1.9}.track{display:flex;align-items:center;justify-content:center;background:var(--yellow);border-radius:28px;padding:14px;font-weight:900;text-align:center}.trust{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0 4% 20px}.trust div{background:#eaf3ff;border:1px solid var(--line);border-radius:14px;padding:14px 8px;text-align:center;font-weight:800}.trust span{display:block;font-size:26px;margin-bottom:5px}
+    footer{background:var(--navy);color:#fff;padding:22px 4% 14px}.footer-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:18px}.footer-grid h3{margin:0 0 10px}.footer-grid a{display:block;margin:7px 0;color:#eaf2ff}.copyright{border-top:1px solid #ffffff55;margin-top:16px;padding-top:12px;font-size:12px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+    @media(max-width:760px){.topbar{font-size:11px}.tagline{display:none}header{padding:10px 4%}.brand-icon{font-size:38px}.brand p{font-size:10px}.menu-btn{display:block}.nav{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;padding:16px 5%;box-shadow:0 8px 12px #0002;flex-direction:column;align-items:stretch}.nav.open{display:flex}.nav a{padding:8px 0;border-bottom:1px solid #edf1f8}.languages{flex-wrap:wrap}.languages button{font-size:11px;padding:7px 9px}.hero{grid-template-columns:1fr;padding:28px 5%;gap:14px}.hero p{font-size:15px}.printer{min-height:175px;font-size:115px}.services{grid-template-columns:repeat(2,1fr);gap:9px}.service{padding:13px 9px;min-height:84px;gap:8px}.service .ico{font-size:29px}.service strong{font-size:13px}.info-grid{grid-template-columns:1fr}.wa-panel{min-height:145px}.highlights{grid-template-columns:1fr}.trust{grid-template-columns:1fr}.trust div{display:flex;align-items:center;justify-content:center;gap:10px}.trust span{margin:0}.footer-grid{grid-template-columns:1fr 1fr}.footer-grid>div:last-child{grid-column:1/-1}}
+    @media(max-width:380px){.brand h1{font-size:20px}.brand-icon{font-size:31px}.languages button{padding:6px 7px}.services{grid-template-columns:1fr}.service{min-height:70px}.qr-placeholder{width:82px;height:82px}.wa-copy h3{font-size:17px}.wa-copy p{font-size:12px}}
+  </style>
 </head>
 <body>
+  <div class="topbar"><div class="contact"><span>☎ +92 300 1234567</span><span>✉ info@asifphotostat.pk</span><span>⌖ Your Shop Address</span></div><div class="tagline">Your Work... Our Priority!</div></div>
   <header>
-    <h1>ASIF PHOTOSTAT</h1>
-    <p>Your Trusted Online Service Center</p>
+    <a class="brand" href="#home"><span class="brand-icon">🖨️</span><span><h1>Asif <span>Photostat</span></h1><p>Printing • Photocopy • Online Services</p></span></a>
+    <button class="menu-btn" aria-label="Open menu" onclick="document.querySelector('.nav').classList.toggle('open')">☰</button>
+    <nav class="nav"><a href="#home">⌂ Home</a><a href="#services">Services</a><a href="#updates">Istiharaat</a><a href="#about">About Us</a><a href="#contact">Contact</a><div class="languages"><button onclick="setLanguage('en')">English</button><button onclick="setLanguage('ur')">اردو</button><button onclick="setLanguage('roman')">Roman Urdu</button></div></nav>
   </header>
-
-  <nav aria-label="Main navigation">
-    <a href="index.html">Home</a>
-    <a href="pages/services.html">Services</a>
-    <a href="pages/istiharaat.html">Istiharaat</a>
-    <a href="pages/contact.html">Contact</a>
-  </nav>
-
   <main>
-    <section>
-      <h2>Welcome to Asif Photostat</h2>
-      <p>Printing, photocopy and online services in one place.</p>
+    <section class="hero" id="home"><div><h2 id="welcome">Welcome to<br><strong>Asif</strong> Photostat</h2><h3>Fast, Reliable &amp; Professional Services</h3><p>All your printing and photocopy needs under one roof.</p><a class="cta" href="#services">Get Services Now&nbsp; →</a></div><div class="printer" aria-label="Printer illustration">🖨️</div></section>
+    <section class="section" id="services"><div class="services">
+      <a class="service" href="#contact"><span class="ico">🖨️</span><strong>Printing &amp;<br>Photocopy</strong></a>
+      <a class="service" href="#contact"><span class="ico">📄</span><strong>Document<br>Services</strong></a>
+      <a class="service" href="#contact"><span class="ico">📠</span><strong>Scanning &amp;<br>PDF</strong></a>
+      <a class="service" href="#contact"><span class="ico">🪪</span><strong>Binding &amp;<br>Lamination</strong></a>
+      <a class="service" href="#contact"><span class="ico">🎧</span><strong>Customer<br>Support</strong></a>
+      <a class="service" href="#contact"><span class="ico">💻</span><strong>Online<br>Applications</strong></a>
+    </div></section>
+    <section class="info-grid" id="updates"><div class="panel"><div class="panel-title">📢 Latest Updates &amp; Istiharaat</div><div class="updates"><div class="update"><span><b class="new">NEW</b>Job &amp; admission announcements</span></div><div class="update"><span><b class="new">NEW</b>Government and private notices</span></div><div class="update"><span><b class="new">NEW</b>Latest service updates</span></div></div></div>
+      <div class="wa-panel"><div class="wa-copy"><h3>🟢 Chat with us on WhatsApp</h3><p>Get support for your questions!</p><a class="wa-btn" href="https://wa.me/923001234567" target="_blank" rel="noopener">☏ Start Chat</a></div><div class="qr-placeholder">WhatsApp QR<br>will be added</div></div>
     </section>
-
-    <section>
-      <h2>Our Services</h2>
-      <p>Printing · Photocopy · Online Forms · Job Advertisements</p>
-    </section>
-
-    <section>
-      <h2>WhatsApp Chat</h2>
-      <p>Contact us for assistance. Our WhatsApp number and QR code will be added here.</p>
-    </section>
+    <section class="highlights" id="about"><div><h3>Our Services Highlights</h3><ul><li>Fast &amp; Reliable Service</li><li>Affordable Prices</li><li>Professional Support</li><li>Quality Work</li></ul></div><a class="track" href="#contact">📦 &nbsp; Track Your Order &nbsp; →</a></section>
+    <section class="trust"><div><span>🛡️</span>Your Data is Secure</div><div><span>⚡</span>Quick Service</div><div><span>🎧</span>Customer Support</div></section>
   </main>
-
-  <footer>
-    <p>© 2026 Asif Photostat. All Rights Reserved.</p>
-  </footer>
+  <footer id="contact"><div class="footer-grid"><div><h3>Quick Links</h3><a href="#home">Home</a><a href="#services">Our Services</a><a href="#updates">Istiharaat</a><a href="#about">About Us</a></div><div><h3>Contact Us</h3><a href="tel:+923001234567">☎ +92 300 1234567</a><a href="https://wa.me/923001234567">WhatsApp Chat</a><a href="mailto:info@asifphotostat.pk">info@asifphotostat.pk</a></div><div><h3>Follow Us</h3><a href="#contact">Facebook</a><a href="#contact">YouTube</a><a href="#contact">TikTok</a></div></div><div class="copyright"><span>© 2026 Asif Photostat. All Rights Reserved.</span><span>Privacy Policy&nbsp; | &nbsp;Terms &amp; Conditions&nbsp; | &nbsp;Help &amp; FAQ</span></div></footer>
+  <script>
+    function setLanguage(lang){
+      const welcome=document.getElementById('welcome');
+      if(lang==='ur'){welcome.innerHTML='خوش آمدید<br><strong>آصف</strong> فوٹو اسٹیٹ';document.documentElement.lang='ur';}
+      else if(lang==='roman'){welcome.innerHTML='Khush Aamdeed<br><strong>Asif</strong> Photostat';document.documentElement.lang='en';}
+      else{welcome.innerHTML='Welcome to<br><strong>Asif</strong> Photostat';document.documentElement.lang='en';}
+    }
+  </script>
 </body>
 </html>
